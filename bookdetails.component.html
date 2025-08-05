@@ -1,0 +1,13 @@
+<h2>Detailed View</h2>
+<p>ID: {{bookobj.id}}</p>
+<p>Title {{bookobj.title}}</p>
+<p>Author {{bookobj.author}}</p>
+<p>Genre {{bookobj.genre}}</p>
+<p>Price {{bookobj.price}}</p>
+
+<div class="btn-group">
+<a routerLink="/" class="btn btn-primary">Home</a>
+<a routerLink="/edit/{{bookobj.id}}" class="btn btn-success">Edit</a>
+
+<button type="submit" class="btn btn-danger" (click)="removedata()">Delete</button>
+</div>

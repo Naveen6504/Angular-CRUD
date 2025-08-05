@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": "b8ee",
+      "title": "The Blue Umbrella",
+      "author": "Ruskin Bond",
+      "genre": "Fiction",
+      "price": 120
+    },
+    {
+      "id": "d115",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "genre": "Fiction / Fantasy",
+      "price": 2000
+    },
+    {
+      "id": "7a59",
+      "title": "bharathi book",
+      "author": "bharathi",
+      "genre": "horrer",
+      "price": 2200
+    }
+  ]
+}

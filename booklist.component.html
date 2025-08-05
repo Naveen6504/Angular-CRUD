@@ -1,0 +1,22 @@
+
+      <h2 class="text-center">All Books</h2>
+      <div class="page-container">
+        <div class="content-wrap">
+<table border="1" rules="all">
+    <thead class="table table-hover mx-auto text-center mt-3">
+        <tr><th>Title</th> <th>Action</th></tr>
+    </thead>
+    <tbody>
+       @for (book of booksar; track $index) {
+        <tr>
+            <td>{{book.title}}</td>
+            <td><a routerLink="/details/{{book.id}}" class="btn btn-link">View</a></td>
+        </tr>
+       }
+    </tbody>
+</table>
+<div class="text-center mt-3">
+    <a routerLink="/new" class="btn btn-primary">Add new book</a>
+</div>
+</div>
+</div>
